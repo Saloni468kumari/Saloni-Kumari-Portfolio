@@ -10,9 +10,9 @@ const projects = [
     desc: "An autonomous AI system powered by cooperative specialized agents that perform live web search orchestration, deep article content scraping, and hierarchical report generation with structural critic evaluation pipelines.",
     stack: ["LangChain", "FastAPI", "Tavily API", "Streamlit"],
     badge: "🔬",
-    status: "In progress",
-    liveUrl: "#",
-    codeUrl: "#",
+    status: "Completed",
+    liveUrl: "https://researchmind-d5z6fztmo68esfmn753u2n.streamlit.app/",
+    codeUrl: "https://github.com/saloni468kumari/researchmind/",
   },
   {
     tag: "New",
