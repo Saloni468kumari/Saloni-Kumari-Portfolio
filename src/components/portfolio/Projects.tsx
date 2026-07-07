@@ -20,9 +20,9 @@ const projects = [
     desc: "A production-grade multimedia analysis engine that ingests local files and YouTube URLs, extracts audio waveforms, performs multi-lingual speech transcription via local Whisper arrays or Sarvam AI, and indexes frames into vector storage for query contextualization.",
     stack: ["LangChain", "Mistral AI", "ChromaDB", "Whisper AI"],
     badge: "📹",
-    status: "In progress",
-    liveUrl: "#",
-    codeUrl: "#",
+    status: "Completed",
+    liveUrl: "https://ai-video-assistant-with-rag-0707.streamlit.app/",
+    codeUrl: "https://github.com/Saloni468kumari/AI-Video-Assistant",
   },
   {
     tag: "Health",
